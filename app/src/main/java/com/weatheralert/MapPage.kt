@@ -180,7 +180,7 @@ fun MapPage(modifier: Modifier = Modifier, viewModel: MainViewModel,favoritosVie
             ExposedDropdownMenuBox(
                 expanded = expandedMap,
                 onExpandedChange = { expandedMap = !expandedMap },
-                modifier = modifier.width(175.dp).background(color = Color.Transparent)
+                modifier = modifier.width(174.dp).background(color = Color.Transparent)
             ) {
                 TextField(
                     value = selectedMap,
